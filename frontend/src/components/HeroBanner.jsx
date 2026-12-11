@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import SearchForm from './SearchForm';
 import './HeroBanner.css';
 
-function Icon({ type }) {
+function Icon({ type }) 
   const paths = {
     person: <><circle cx="12" cy="7" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3M16 11h6m-3-3v6"/></>,
     briefcase: <><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12a20 20 0 0 0 18 0M10 12v3h4v-3"/></>,
